@@ -176,6 +176,7 @@ This survey offers a structured and comprehensive analysis of Multimodal RAG sys
 
 | **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link**                                                                                             |
 |------------------|------------------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
+| MMESGBench       | 933 expert-validated QA pairs over 45 long, visually rich ESG documents (single-page, cross-page, and unanswerable) with fine-grained multimodal evidence; evaluates text-only, multimodal, and retrieval-augmented models | Image, Text | [MMESGBench](https://arxiv.org/abs/2507.18932) |
 | VisR-RAG-Fin     | Page-level QA over visually rich financial reports (layout preserved) for comparing text-only, multimodal, and hybrid RAG pipelines | Image, Text | [VisR-RAG-Fin](https://arxiv.org/abs/2610.24822) |
 | TopoGraphRAG-Bench | 2,024 questions over 201 long, visually rich documents under single-hop, bridge-chain, and multi-source evidence topologies | Image, Text | [TopoGraphRAG-Bench](https://arxiv.org/abs/2610.09360) |
 | MKG-RAG-Bench    | Retrieval-focused benchmark for multimodal knowledge-graph RAG, built from general-domain and medical multimodal KGs with aligned QA sets | Image, Text | [MKG-RAG-Bench](https://arxiv.org/abs/2606.26458) |
