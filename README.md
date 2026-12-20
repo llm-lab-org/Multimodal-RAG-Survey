@@ -488,6 +488,7 @@ This survey offers a structured and comprehensive analysis of Multimodal RAG sys
 - [Wiki-LLaVA: Hierarchical Retrieval-Augmented Generation for Multimodal LLMs](https://openaccess.thecvf.com/content/CVPR2024/html/Caffagni_Wiki-LLaVA_Hierarchical_Retrieval-Augmented_Generation_for_Multimodal_LLMs_CVPR_2024_paper.html) ![](https://img.shields.io/badge/date-2024.05-red)
 
 #### 🎡 Adaptive and Iterative Retrieval
+- [EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/abs/2612.26268) ![](https://img.shields.io/badge/date-2026.12-red)
 - [Routing Before Looking: Query-Adaptive Evidence Acquisition for Long-form Video Understanding](https://arxiv.org/abs/2608.20805) ![](https://img.shields.io/badge/date-2026.08-red)
 - [WikiSeeker: Rethinking the Role of Vision-Language Models in Knowledge-Based Visual Question Answering](https://arxiv.org/abs/2604.05818) ![](https://img.shields.io/badge/date-2026.04-red)
 - [MARA: A Multimodal Adaptive Retrieval-Augmented Framework for Document Question Answering](https://arxiv.org/abs/2604.16313) ![](https://img.shields.io/badge/date-2026.02-red)
