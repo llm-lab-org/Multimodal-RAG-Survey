@@ -140,6 +140,7 @@ This survey offers a structured and comprehensive analysis of Multimodal RAG sys
 
 | **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link**                                                                                             |
 |------------------|------------------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
+| AICC Bench | 1,092 scripted evaluation calls testing when to retrieve missing evidence and whether the caller hears the correct answer in time | Audio, Text | [AICC Bench](https://arxiv.org/abs/2612.30293) |
 | VeriSpeak        | 3,879 spoken claims (temporal, geographical, relational) with balanced true/false labels for retrieval-augmented speech fact verification | Audio, Text | [VeriSpeak](https://arxiv.org/abs/2609.30227) |
 | AudioRAG         | LLM-generated and manually curated audio QA pairs that require retrieving external information from the web | Audio, Text | [AudioRAG](https://arxiv.org/abs/2602.10656) |
 | LibriSpeech     | 1,000 hours of read English speech with corresponding text; ASR corpus based on audiobooks.                     | Audio, Text      | [LibriSpeech](https://www.openslr.org/12)                                                           |
